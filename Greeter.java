@@ -22,5 +22,7 @@ public class Greeter {
     String name = args[2];
     Greeter greeter = new Greeter(language, country, name);
     System.out.println(greeter.sayHello());
+    int length= args.length;
+    System.out.println("The length of args is "+length);
   }
 }
